@@ -1,3 +1,5 @@
+console.log("Smart Utility Toolkit - Calculator");
+
 const args = process.argv.slice(2);
 
 const operation = args[0];
