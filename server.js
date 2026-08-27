@@ -4,6 +4,7 @@ const PORT = 3000;
 
 const server = http.createServer((req, res) => {
     console.log(`Request received: ${req.method} ${req.url}`);
+    console.log("Processing request...");
 
     res.setHeader("Content-Type", "text/plain");
 
